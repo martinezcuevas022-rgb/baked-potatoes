@@ -1,0 +1,17 @@
+[33mcommit fa2d664c1e4c0d18ac0ec4ee094b7fd4a2169e7e[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Carlos Martinez <carlosluismartinez2122@gmail.com>
+Date:   Thu Dec 17 21:48:25 2026 -0600
+
+    add ingredients list
+
+[33mcommit 67ef1c24558dbfe774d85c50989ba688f8584d39[m
+Author: Carlos Martinez <carlosluismartinez2122@gmail.com>
+Date:   Thu Dec 17 21:36:35 2026 -0600
+
+    write recipe introduction
+
+[33mcommit 8ecc284c5f456def974a683c4e1ada0c723cbb9d[m
+Author: martinezcuevas022-rgb <carlosluismartinez2122@gmail.com>
+Date:   Thu Dec 17 21:06:28 2026 -0600
+
+    Initial commit
